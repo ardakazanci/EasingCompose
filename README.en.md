@@ -36,7 +36,7 @@ The UI should help the curve explain itself.
 
 ## Preview
 
-<video src="docs/media/easing.mp4" controls muted loop playsinline width="720"></video>
+<img src="docs/media/easing.webp" width="720" alt="Demo app previewing an easing curve">
 
 [Watch the demo video](docs/media/easing.mp4)
 
