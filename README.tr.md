@@ -33,7 +33,7 @@ Arayüzün hedefi: az konuşan, hızlı anlatan, dokunduğunda ne yaptığını 
 
 ## Önizleme
 
-<video src="docs/media/easing.mp4" controls muted loop playsinline width="720"></video>
+<img src="docs/media/easing.webp" width="720" alt="Bir easing eğrisini önizleyen demo uygulaması">
 
 [Demo videosunu izle](docs/media/easing.mp4)
 
